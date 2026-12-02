@@ -1,8 +1,8 @@
 # TaskFlow — Task & Project Collaboration System
 
-**Student:** MFIZI MICO MICO  
+**Student:** MFIZI MICO  
 **Registration No.:** 224017075  
-**Assignment No.:** 28 (Group 1)  
+**Assignment No.:** 28 (Group 2)  
 **Scope:** Teams create projects, assign tasks, comment, and track status.
 
 ---
