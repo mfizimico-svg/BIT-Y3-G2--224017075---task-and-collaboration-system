@@ -103,3 +103,8 @@ collaboration-system/
 - **CSRF Protection:** Cryptographic per-session token (`bin2hex(random_bytes(32))`) verified on all `POST` forms (`Csrf::verifyPost()`) and AJAX `POST` requests via `X-CSRF-TOKEN` (`Csrf::verifyJsonPost()`).
 - **Authentication & Sessions:** `password_hash(..., PASSWORD_DEFAULT)` and `password_verify()`, plus `session_regenerate_id(true)` on login/logout.
 - **Validation:** Dual-layer validation (HTML5 + `app.js` client-side + PHP `*Validator.php` server-side).
+- ## Project Demonstration Video
+
+Watch our project demonstration:
+
+[Watch Video](https://github.com/mfizimico-svg/BIT-Y3-G2--224017075---task-and-collaboration-system/blob/main/project_demo_compressed.mp4)
