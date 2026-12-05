@@ -109,4 +109,6 @@ Watch our project demonstration:
 
 [Watch Video](https://github.com/mfizimico-svg/BIT-Y3-G2--224017075---task-and-collaboration-system/blob/main/project_demo_compressed.mp4)## Project Demonstration Video
 
-[Watch Project Demonstration](./project_demo_compressed.mp4)
+[Watch Project Demonstration](./project_demo_compressed.mp4)## Project Demonstration Video
+
+[Watch our project demonstration](./project_demo_compressed.mp4)
