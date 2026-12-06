@@ -111,4 +111,12 @@ Watch our project demonstration:
 
 [Watch Project Demonstration](./project_demo_compressed.mp4)## Project Demonstration Video
 
-[Watch our project demonstration](./project_demo_compressed.mp4)https://github.com/mfizimico-svg/BIT-Y3-G2--224017075---task-and-collaboration-system/raw/refs/heads/main/project_demo_compressed.mp4
+[## 6. Project Demonstration Video
+
+This video demonstrates the main features and functionality of our Task & Project Collaboration System, including project management, task assignment, comments, and status tracking.
+
+### Watch Project Demonstration
+
+[▶ CLICK HERE TO WATCH OUR PROJECT DEMONSTRATION](https://drive.google.com/file/d/1L3gf4lMI94h-O6WTQy4OmM3bQKMyPeIg/view?usp=drive_link)
+
+
